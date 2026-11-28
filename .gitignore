@@ -1,0 +1,28 @@
+
+# visual studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# build output
+Debug/
+Release/
+x64/
+x86/
+out/
+build/
+
+# compiled files
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.pch
+emergency.txt
+
+# intellisense
+ipch/
